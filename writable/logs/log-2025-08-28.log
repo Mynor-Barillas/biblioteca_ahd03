@@ -1,0 +1,113 @@
+CRITICAL - 2025-08-28 16:04:53 --> ErrorException: Undefined property: stdClass::$codigo_tamanio
+[Method: GET, Route: libros]
+in APPPATH\Views\vista_libros.php on line 169.
+ 1 APPPATH\Views\vista_libros.php(169): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$codigo_tamanio', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_libros.php', 169)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_libros.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_libros', [], true)
+ 5 APPPATH\Controllers\controlLibros.php(25): view('vista_libros', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlLibros->vistaLibros()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlLibros))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-08-28 18:03:52 --> mysqli_sql_exception: Table 'fs2025_biblioteca.tipos_equipos' doesn't exist in C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\app\Controllers\controlEmpleados.php(17): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(933): App\Controllers\controlEmpleados->vistaEmpleados()
+#6 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEmpleados))
+#7 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-08-28 18:03:53 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'fs2025_biblioteca.tipos_equipos' doesn't exist
+[Method: GET, Route: empleados]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tipos_equipos`', [], false)
+ 2 APPPATH\Controllers\controlEmpleados.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlEmpleados->vistaEmpleados()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEmpleados))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-28 18:03:53 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'fs2025_biblioteca.tipos_equipos' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tipos_equipos`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tipos_equipos`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tipos_equipos`', [], false)
+ 4 APPPATH\Controllers\controlEmpleados.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlEmpleados->vistaEmpleados()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEmpleados))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-28 18:03:53 --> [Caused by] mysqli_sql_exception: Table 'fs2025_biblioteca.tipos_equipos' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `tipos_equipos`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tipos_equipos`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tipos_equipos`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tipos_equipos`', [], false)
+ 5 APPPATH\Controllers\controlEmpleados.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlEmpleados->vistaEmpleados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEmpleados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-28 18:04:30 --> ErrorException: Undefined property: mysqli::$tipo_usuario_id
+[Method: GET, Route: empleados]
+in APPPATH\Views\vista_empleados.php on line 45.
+ 1 APPPATH\Views\vista_empleados.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: mysqli::$tipo_usuario_id', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_empleados.php', 45)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_empleados.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_empleados', [], true)
+ 5 APPPATH\Controllers\controlEmpleados.php(20): view('vista_empleados', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlEmpleados->vistaEmpleados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEmpleados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-28 18:05:44 --> ErrorException: Undefined property: mysqli::$tipo_usuario_id
+[Method: GET, Route: empleados]
+in APPPATH\Views\vista_empleados.php on line 45.
+ 1 APPPATH\Views\vista_empleados.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: mysqli::$tipo_usuario_id', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_empleados.php', 45)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_empleados.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_empleados', [], true)
+ 5 APPPATH\Controllers\controlEmpleados.php(20): view('vista_empleados', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlEmpleados->vistaEmpleados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEmpleados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-28 18:06:38 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Result::getRestult()
+[Method: GET, Route: empleados]
+in APPPATH\Views\vista_empleados.php on line 75.
+ 1 SYSTEMPATH\View\View.php(226): include()
+ 2 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_empleados', [], true)
+ 4 APPPATH\Controllers\controlEmpleados.php(20): view('vista_empleados', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlEmpleados->vistaEmpleados()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEmpleados))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

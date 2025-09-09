@@ -1,0 +1,379 @@
+ERROR - 2025-08-27 15:12:47 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`c...' at line 1 in C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `prestam...', 0)
+#1 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `prestam...')
+#2 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `prestam...')
+#3 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `prestam...', Array, false)
+#4 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\app\Controllers\controlPrestamos.php(12): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+#6 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+#7 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-08-27 15:12:47 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`c...' at line 1
+[Method: GET, Route: prestamos]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`', [], false)
+ 2 APPPATH\Controllers\controlPrestamos.php(12): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 15:12:47 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`c...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`', [], false)
+ 4 APPPATH\Controllers\controlPrestamos.php(12): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 15:12:47 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`c...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`', [], false)
+ 5 APPPATH\Controllers\controlPrestamos.php(12): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-08-27 15:13:43 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = ...' at line 1 in C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `prestam...', 0)
+#1 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `prestam...')
+#2 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `prestam...')
+#3 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `prestam...', Array, false)
+#4 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\app\Controllers\controlPrestamos.php(12): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+#6 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+#7 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-08-27 15:13:43 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = ...' at line 1
+[Method: GET, Route: prestamos]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`', [], false)
+ 2 APPPATH\Controllers\controlPrestamos.php(12): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 15:13:43 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = ...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`', [], false)
+ 4 APPPATH\Controllers\controlPrestamos.php(12): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 15:13:43 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = ...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`', [], false)
+ 5 APPPATH\Controllers\controlPrestamos.php(12): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-08-27 15:13:45 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = ...' at line 1 in C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `prestam...', 0)
+#1 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `prestam...')
+#2 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `prestam...')
+#3 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `prestam...', Array, false)
+#4 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\app\Controllers\controlPrestamos.php(12): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+#6 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+#7 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-08-27 15:13:45 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = ...' at line 1
+[Method: GET, Route: prestamos]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`', [], false)
+ 2 APPPATH\Controllers\controlPrestamos.php(12): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 15:13:45 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = ...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`', [], false)
+ 4 APPPATH\Controllers\controlPrestamos.php(12): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 15:13:45 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = ...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `prestamos`.*, (concat(empleados.nombre, " ", empleados.apellido)) AS nombre_empleado)
+FROM `prestamos`
+INNER JOIN `empleados` ON `prestamos`.`codigo_empleado` = `empleados`.`codigo_empleado`', [], false)
+ 5 APPPATH\Controllers\controlPrestamos.php(12): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-08-27 15:14:28 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AS nombre_empleado)
+FROM `empleados`' at line 1 in C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `emplead...', 0)
+#1 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `emplead...')
+#2 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `emplead...')
+#3 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `emplead...', Array, false)
+#4 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\app\Controllers\controlPrestamos.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+#6 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+#7 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-08-27 15:14:28 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AS nombre_empleado)
+FROM `empleados`' at line 1
+[Method: GET, Route: prestamos]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `empleados`.`codigo_empleado`, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `empleados`', [], false)
+ 2 APPPATH\Controllers\controlPrestamos.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 15:14:28 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AS nombre_empleado)
+FROM `empleados`' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `empleados`.`codigo_empleado`, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `empleados`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `empleados`.`codigo_empleado`, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `empleados`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `empleados`.`codigo_empleado`, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `empleados`', [], false)
+ 4 APPPATH\Controllers\controlPrestamos.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 15:14:28 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AS nombre_empleado)
+FROM `empleados`' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `empleados`.`codigo_empleado`, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `empleados`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `empleados`.`codigo_empleado`, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `empleados`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `empleados`.`codigo_empleado`, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `empleados`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `empleados`.`codigo_empleado`, (concat(empleados.nombre, " ", empleados.apellido) AS nombre_empleado)
+FROM `empleados`', [], false)
+ 5 APPPATH\Controllers\controlPrestamos.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 15:18:29 --> ErrorException: Undefined property: stdClass::$empleado
+[Method: GET, Route: prestamos]
+in APPPATH\Views\vista_prestamos.php on line 44.
+ 1 APPPATH\Views\vista_prestamos.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$empleado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_prestamos.php', 44)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_prestamos.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_prestamos', [], true)
+ 5 APPPATH\Controllers\controlPrestamos.php(18): view('vista_prestamos', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 15:20:29 --> ErrorException: Undefined property: CodeIgniter\Database\MySQLi\Result::$codigo_empleado
+[Method: GET, Route: prestamos]
+in APPPATH\Views\vista_prestamos.php on line 130.
+ 1 APPPATH\Views\vista_prestamos.php(130): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\Database\\MySQLi\\Result::$codigo_empleado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_prestamos.php', 130)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_prestamos.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_prestamos', [], true)
+ 5 APPPATH\Controllers\controlPrestamos.php(18): view('vista_prestamos', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->vistaPrestamos()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 17:06:46 --> ParseError: syntax error, unexpected token ":"
+[Method: POST, Route: try_login]
+in APPPATH\Controllers\EmpleadosController.php on line 12.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Controllers\\EmpleadosController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\EmpleadosController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\EmpleadosController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\EmpleadosController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 17:09:24 --> ParseError: syntax error, unexpected token "="
+[Method: POST, Route: try_login]
+in APPPATH\Controllers\EmpleadosController.php on line 16.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Controllers\\EmpleadosController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\EmpleadosController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\EmpleadosController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\EmpleadosController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 17:09:40 --> ParseError: syntax error, unexpected identifier "incorrecto", expecting "," or ";"
+[Method: POST, Route: try_login]
+in APPPATH\Controllers\EmpleadosController.php on line 17.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Controllers\\EmpleadosController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\EmpleadosController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\EmpleadosController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\EmpleadosController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 17:42:58 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "login.php"
+[Method: GET, Route: login]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('login.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('login', [], true)
+ 3 APPPATH\Controllers\Home.php(14): view('login')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->logger()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 18:00:35 --> Error: Call to undefined method Config\Database::connetc()
+[Method: POST, Route: agregarPrestamo]
+in APPPATH\Controllers\controlPrestamos.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->agregarPrestamos()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-27 18:03:15 --> ErrorException: Undefined array key "txt_libro"
+[Method: POST, Route: editarPrestamo/3586]
+in APPPATH\Controllers\controlPrestamos.php on line 52.
+ 1 APPPATH\Controllers\controlPrestamos.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "txt_libro"', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Controllers\\controlPrestamos.php', 52)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlPrestamos->editarPrestamos('3586')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlPrestamos))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

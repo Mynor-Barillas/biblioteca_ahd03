@@ -1,0 +1,154 @@
+CRITICAL - 2025-08-22 15:06:52 --> ErrorException: Undefined property: stdClass::$codio_grado
+[Method: GET, Route: grados]
+in APPPATH\Views\vista_grados.php on line 85.
+ 1 APPPATH\Views\vista_grados.php(85): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$codio_grado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php', 85)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_grados', [], true)
+ 5 APPPATH\Controllers\controlGrados.php(13): view('vista_grados', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlGrados->vistaGrados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlGrados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-22 15:25:12 --> ErrorException: Undefined property: stdClass::$codig_grado
+[Method: GET, Route: grados]
+in APPPATH\Views\vista_grados.php on line 97.
+ 1 APPPATH\Views\vista_grados.php(97): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$codig_grado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php', 97)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_grados', [], true)
+ 5 APPPATH\Controllers\controlGrados.php(13): view('vista_grados', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlGrados->vistaGrados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlGrados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-22 15:42:50 --> ErrorException: Undefined variable $grado
+[Method: GET, Route: grados]
+in APPPATH\Views\vista_grados.php on line 38.
+ 1 APPPATH\Views\vista_grados.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $grado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php', 38)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_grados', [], true)
+ 5 APPPATH\Controllers\controlGrados.php(13): view('vista_grados', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlGrados->vistaGrados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlGrados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-22 15:44:11 --> ErrorException: Undefined variable $grado
+[Method: GET, Route: grados]
+in APPPATH\Views\vista_grados.php on line 38.
+ 1 APPPATH\Views\vista_grados.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $grado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php', 38)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_grados', [], true)
+ 5 APPPATH\Controllers\controlGrados.php(13): view('vista_grados', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlGrados->vistaGrados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlGrados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-22 15:44:13 --> ErrorException: Undefined variable $grado
+[Method: GET, Route: grados]
+in APPPATH\Views\vista_grados.php on line 38.
+ 1 APPPATH\Views\vista_grados.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $grado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php', 38)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_grados', [], true)
+ 5 APPPATH\Controllers\controlGrados.php(13): view('vista_grados', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlGrados->vistaGrados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlGrados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-22 15:44:13 --> ErrorException: Undefined variable $grado
+[Method: GET, Route: grados]
+in APPPATH\Views\vista_grados.php on line 38.
+ 1 APPPATH\Views\vista_grados.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $grado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php', 38)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_grados', [], true)
+ 5 APPPATH\Controllers\controlGrados.php(13): view('vista_grados', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlGrados->vistaGrados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlGrados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-22 15:44:13 --> ErrorException: Undefined variable $grado
+[Method: GET, Route: grados]
+in APPPATH\Views\vista_grados.php on line 38.
+ 1 APPPATH\Views\vista_grados.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $grado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php', 38)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_grados', [], true)
+ 5 APPPATH\Controllers\controlGrados.php(13): view('vista_grados', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlGrados->vistaGrados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlGrados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-22 15:44:14 --> ErrorException: Undefined variable $grado
+[Method: GET, Route: grados]
+in APPPATH\Views\vista_grados.php on line 38.
+ 1 APPPATH\Views\vista_grados.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $grado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php', 38)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_grados', [], true)
+ 5 APPPATH\Controllers\controlGrados.php(13): view('vista_grados', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlGrados->vistaGrados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlGrados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-22 15:44:14 --> ErrorException: Undefined variable $grado
+[Method: GET, Route: grados]
+in APPPATH\Views\vista_grados.php on line 38.
+ 1 APPPATH\Views\vista_grados.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $grado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php', 38)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_grados', [], true)
+ 5 APPPATH\Controllers\controlGrados.php(13): view('vista_grados', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlGrados->vistaGrados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlGrados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-22 15:44:14 --> ErrorException: Undefined variable $grado
+[Method: GET, Route: grados]
+in APPPATH\Views\vista_grados.php on line 38.
+ 1 APPPATH\Views\vista_grados.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $grado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php', 38)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_grados', [], true)
+ 5 APPPATH\Controllers\controlGrados.php(13): view('vista_grados', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlGrados->vistaGrados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlGrados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-22 15:45:18 --> ErrorException: Undefined variable $subgrado
+[Method: GET, Route: grados]
+in APPPATH\Views\vista_grados.php on line 95.
+ 1 APPPATH\Views\vista_grados.php(95): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $subgrado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php', 95)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_grados.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_grados', [], true)
+ 5 APPPATH\Controllers\controlGrados.php(13): view('vista_grados', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlGrados->vistaGrados()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlGrados))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

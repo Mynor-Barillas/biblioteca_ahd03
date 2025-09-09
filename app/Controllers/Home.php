@@ -1,0 +1,17 @@
+<?php
+
+namespace App\Controllers;
+
+class Home extends BaseController
+{
+    public function index(): string
+    {
+        return view('inicio');
+    }
+
+    public function logger(){
+
+        return view('login');
+    }
+
+}

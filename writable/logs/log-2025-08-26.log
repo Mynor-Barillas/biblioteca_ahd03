@@ -1,0 +1,135 @@
+CRITICAL - 2025-08-26 17:05:51 --> ParseError: syntax error, unexpected token ":"
+[Method: GET, Route: estudiantes]
+in APPPATH\Controllers\controlEstudiantes.php on line 15.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Controllers\\controlEstudiantes.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\controlEstudiantes')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\controlEstudiantes')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\controlEstudiantes', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-26 17:06:04 --> Error: Call to undefined method Config\Database::connet()
+[Method: GET, Route: estudiantes]
+in APPPATH\Controllers\controlEstudiantes.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlEstudiantes->vistaEstudiantes()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEstudiantes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-26 17:06:57 --> ParseError: syntax error, unexpected token ")"
+[Method: GET, Route: estudiantes]
+in APPPATH\Views\vista_estudiantes.php on line 82.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_estudiantes', [], true)
+ 3 APPPATH\Controllers\controlEstudiantes.php(18): view('vista_estudiantes', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlEstudiantes->vistaEstudiantes()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEstudiantes))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-26 17:07:18 --> ErrorException: Undefined property: stdClass::$Grado
+[Method: GET, Route: estudiantes]
+in APPPATH\Views\vista_estudiantes.php on line 122.
+ 1 APPPATH\Views\vista_estudiantes.php(122): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$Grado', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_estudiantes.php', 122)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Views\\vista_estudiantes.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_estudiantes', [], true)
+ 5 APPPATH\Controllers\controlEstudiantes.php(18): view('vista_estudiantes', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlEstudiantes->vistaEstudiantes()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEstudiantes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-26 17:31:34 --> ParseError: syntax error, unexpected variable "$builder"
+[Method: GET, Route: estudiantes]
+in APPPATH\Controllers\controlEstudiantes.php on line 34.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Controllers\\controlEstudiantes.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\controlEstudiantes')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\controlEstudiantes')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\controlEstudiantes', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-08-26 17:33:41 --> mysqli_sql_exception: Unknown column 'carne_alumno' in 'order clause' in C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\app\Controllers\controlEstudiantes.php(17): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(933): App\Controllers\controlEstudiantes->vistaEstudiantes()
+#6 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEstudiantes))
+#7 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\fs2025\ci4_m3ra1_ahd03\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-08-26 17:33:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'carne_alumno' in 'order clause'
+[Method: GET, Route: estudiantes]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `grados`
+ORDER BY `carne_alumno` ASC', [], false)
+ 2 APPPATH\Controllers\controlEstudiantes.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlEstudiantes->vistaEstudiantes()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEstudiantes))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-26 17:33:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'carne_alumno' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `grados`
+ORDER BY `carne_alumno` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `grados`
+ORDER BY `carne_alumno` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `grados`
+ORDER BY `carne_alumno` ASC', [], false)
+ 4 APPPATH\Controllers\controlEstudiantes.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlEstudiantes->vistaEstudiantes()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEstudiantes))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-26 17:33:41 --> [Caused by] mysqli_sql_exception: Unknown column 'carne_alumno' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `grados`
+ORDER BY `carne_alumno` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `grados`
+ORDER BY `carne_alumno` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `grados`
+ORDER BY `carne_alumno` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `grados`
+ORDER BY `carne_alumno` ASC', [], false)
+ 5 APPPATH\Controllers\controlEstudiantes.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlEstudiantes->vistaEstudiantes()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEstudiantes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-26 17:38:59 --> ErrorException: Undefined array key "txt_nombre_1"
+[Method: POST, Route: editarEstudiante/1]
+in APPPATH\Controllers\controlEstudiantes.php on line 52.
+ 1 APPPATH\Controllers\controlEstudiantes.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "txt_nombre_1"', 'C:\\xampp\\htdocs\\fs2025\\ci4_m3ra1_ahd03\\app\\Controllers\\controlEstudiantes.php', 52)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlEstudiantes->editarEstudiantes('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlEstudiantes))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
